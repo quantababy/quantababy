@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="#read-the-dial">
-    <img src="./assets/hero-3d.gif" width="1000" alt="Prabhat Tiwari · 3D rotating forecast gyroscope and engineering telemetry" />
+    <img src="./assets/hero.svg" width="1000" alt="Prabhat Tiwari · 3D rotating forecast gyroscope and engineering telemetry" />
   </a>
 </p>
 
@@ -84,7 +84,7 @@ A training observation becomes eligible **only after its entire five-day outcome
 <br />
 
 <p align="center">
-  <img src="./assets/surface-3d.gif" width="1000" alt="Animated 3D realized variance surface; log-scaled four-date means" />
+  <img src="./assets/surface.svg" width="1000" alt="Animated 3D realized variance surface; log-scaled four-date means" />
 </p>
 
 ---
