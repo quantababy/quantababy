@@ -1,12 +1,8 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:1e1b4b,100:7c3aed&height=210§ion=header&text=PRABHAT%20TIWARI&fontSize=50&fontColor=f8fafc&fontAlignY=38&desc=Forecasting%20Systems%20%C2%B7%20Low-Latency%20Backends%20%C2%B7%20Applied%20ML&descAlignY=60&descSize=15&descColor=e08e6d&animation=twinkling" width="100%" alt="Prabhat Tiwari Header" />
-</p>
-
-<p align="center">
-  <a href="#systems">
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=900&color=E08E6D¢er=true&vCenter=true&repeat=true&width=820&height=38&lines=VolatilityForge+%C2%B7+1%2C196+OOS+SPY+dates+%C2%B7+-18.54%25+mean+QLIKE;Celeris+Cache+%C2%B7+58%2C219+forecasts+%C2%B7+1%2C431ms+to+4.14ms+latency;AEGIS+Firewall+%C2%B7+0.2-0.7ms+prompt+triage+%C2%B7+6+threat+classes;VeritasChain+%C2%B7+PyTorch+Geometric+GNN+%C2%B7+451+passing+unit+tests" alt="Live engineering benchmarks" />
+  <a href="#read-the-dial">
+    <img src="./assets/hero-3d.svg" width="100%" alt="Prabhat Tiwari · 3D Rotating Forecast Gyroscope and Live Engineering Telemetry" />
   </a>
 </p>
 
@@ -34,7 +30,11 @@ A warehouse can ship zero parts while customers are still waiting. I built **Cel
 
 ## ◎ VolatilityForge — An Interactive Out-of-Sample Experiment
 
-Across **1,196 out-of-sample dates** in [**VolatilityForge**](https://github.com/quantababy/VolatilityForge), forecasting five-day realized variance for SPY, a bias correction to the HAR-RV baseline lowered average forecast loss by **18.54%**.
+Every radial tick in my forecast dial tracks one out-of-sample date from [**VolatilityForge**](https://github.com/quantababy/VolatilityForge), predicting five-day realized variance for SPY. A bias correction to the HAR-RV baseline lowered average forecast loss by **18.54%**.
+
+<p align="center">
+  <img src="./assets/forecast-dial.svg" width="100%" alt="Animated radial plot of 1,196 VolatilityForge forecast dates and volatility regime comparison" />
+</p>
 
 > **Hypothesis check:** If average loss dropped 18.54%, did the corrected model win on most dates?
 
@@ -45,7 +45,7 @@ Across **1,196 out-of-sample dates** in [**VolatilityForge**](https://github.com
 
 **No — it won on 496 of 1,196 dates (41.5%).**
 
-Even though mean QLIKE loss dropped sharply, the baseline outperformed the bias-corrected model on 58.5% of individual dates.
+Each thick copper stroke marks a date where the correction had lower QLIKE loss; each fine stroke marks a date where the baseline won. Start at 12 o'clock on the inner ring, read clockwise, and step outward one ring every 52 dates.
 
 → [Inspect every forecast, date by date (`CSV`)](https://github.com/quantababy/VolatilityForge/blob/3a1ce3338630b485a5e5d87cea69a48bb19cf679/reports/har_rv_five_day_oos_smearing_experiment.csv)
 
@@ -76,6 +76,12 @@ Grouping dates by subsequent realized variance exposes the asymmetry. Mean QLIKE
 A training observation becomes eligible **only after its entire five-day outcome window has resolved**, keeping EWMA, GARCH, GJR-GARCH, HAR-RV, and LightGBM strictly comparable across walk-forward splits.
 
 </details>
+
+<br>
+
+<p align="center">
+  <img src="./assets/surface-3d.svg" width="100%" alt="Animated 3D Realized Variance Surface Manifold" />
+</p>
 
 ---
 
@@ -150,10 +156,10 @@ Full-stack fact-checking platform (`Python`, `FastAPI`, `React`, `TypeScript`) c
 
 <p align="center">
   <a href="https://leetcode.com/u/prabhat_4884/">
-    <img width="48%" alt="LeetCode Live Stats" src="https://leetcard.jacoblin.cool/prabhat_4884?theme=dark&font=JetBrains%20Mono&ext=contest" />
+    <img width="49%" alt="LeetCode Live Stats" src="https://leetcard.jacoblin.cool/prabhat_4884?theme=dark&font=JetBrains%20Mono&ext=contest" />
   </a>
   <a href="https://github.com/quantababy">
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=quantababy&show_icons=true&theme=transparent&hide_border=true&title_color=e08e6d&icon_color=a78bfa&text_color=94a3b8" width="46%" alt="GitHub Live Stats" />
+    <img width="47%" alt="GitHub Live Stats" src="https://github-readme-stats-fast.vercel.app/api?username=quantababy&show_icons=true&theme=transparent&hide_border=true&title_color=e08e6d&icon_color=a78bfa&text_color=94a3b8" />
   </a>
 </p>
 
@@ -193,6 +199,3 @@ Open to **Software Engineering & Applied ML internships** and **2027 new-grad ro
   <a href="https://leetcode.com/u/prabhat_4884/"><kbd> LeetCode </kbd></a> 
   <a href="#top"><kbd> ↑ Top </kbd></a>
 </p>
-
-<p align="center">
-  <img src="
