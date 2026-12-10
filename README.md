@@ -60,24 +60,17 @@
 
 <p align="center">
   <a href="https://github.com/quantababy">
-    <img height="175" src="https://streak-stats.demolab.com/?user=quantababy&theme=tokyonight&hide_border=true&background=090D16&ring=E08E6D&fire=E08E6D&currStreakLabel=A78BFA&sideLabels=94A3B8&dates=64748B" alt="GitHub Animated Streak" />
+    <img width="48%" src="./assets/github-streak.svg" alt="GitHub Animated Streak" />
   </a>
   <a href="https://github.com/quantababy">
-    <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=quantababy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090d16&title_color=e08e6d&icon_color=a78bfa&text_color=e2e8f0" alt="GitHub Live Stats" />
+    <img width="48%" src="./assets/github-stats.svg" alt="GitHub Live Stats" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/quantababy">
-    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=quantababy&bg_color=090d16&color=a78bfa&line=e08e6d&point=f8fafc&area=true&area_color=7c3aed&hide_border=true&radius=8&custom_title=Live%2031-Day%20Contribution%20Pulse" alt="GitHub Live Activity Graph" />
+    <img width="100%" src="./assets/github-activity.svg" alt="GitHub Live Activity Graph" />
   </a>
-</p>
-
----
-
-<!-- 6. CUSTOM 3D ANIMATED SURFACE MANIFOLD (SELF-HOSTED IN YOUR REPO) -->
-<p align="center">
-  <img src="./assets/surface.svg" width="100%" alt="Animated 3D Realized Variance Surface Manifold" />
 </p>
 
 ---
@@ -113,7 +106,7 @@
 
 <!-- 8. VISUAL STACK GRID + ANIMATED FOOTER -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,cpp,ts,js,fastapi,react,nextjs,pytorch,threejs,docker,postgres,redis,nginx,sqlite,solidity,git,githubactions&theme=dark&perline=9" alt="Engineering Stack" />
+  <img src="./assets/stack-floating.svg" width="840" alt="Engineering Stack" />
 </p>
 
 <p align="center">

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 220" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ghsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a14" />
+      <stop offset="55%" stop-color="#0c1222" />
+      <stop offset="100%" stop-color="#110b22" />
+    </linearGradient>
+
+    <radialGradient id="gyroGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e08e6d" stop-opacity="0.34" />
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#070a14" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="copperArc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="55%" stop-color="#e08e6d" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+
+    <linearGradient id="medFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <filter id="ghsGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="ghsClip">
+      <rect x="0" y="0" width="500" height="220" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ghsClip)">
+    <rect width="500" height="220" fill="url(#ghsBg)" />
+
+    <!-- Header -->
+    <text x="26" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" fill="#e08e6d">
+      Prabhat Tiwari's GitHub Stats
+    </text>
+
+    <!-- Stats Rows -->
+    <g transform="translate(26, 66)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+      <!-- Stars -->
+      <circle cx="6" cy="4" r="4" fill="#a78bfa">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.6s" repeatCount="indefinite" />
+      </circle>
+      <text x="20" y="8" fill="#cbd5e1" font-weight="600">Total Stars Earned:</text>
+      <text x="255" y="8" text-anchor="end" fill="#f8fafc" font-weight="800">5</text>
+
+      <!-- Commits -->
+      <circle cx="6" cy="30" r="4" fill="#e08e6d">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.6s" begin="0.4s" repeatCount="indefinite" />
+      </circle>
+      <text x="20" y="34" fill="#cbd5e1" font-weight="600">Total Commits (2026):</text>
+      <text x="255" y="34" text-anchor="end" fill="#e08e6d" font-weight="800">273</text>
+
+      <!-- PRs -->
+      <circle cx="6" cy="56" r="4" fill="#38bdf8">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.6s" begin="0.8s" repeatCount="indefinite" />
+      </circle>
+      <text x="20" y="60" fill="#cbd5e1" font-weight="600">Total PRs:</text>
+      <text x="255" y="60" text-anchor="end" fill="#94a3b8" font-weight="800">0</text>
+
+      <!-- Issues -->
+      <circle cx="6" cy="82" r="4" fill="#a78bfa">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.6s" begin="1.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="20" y="86" fill="#cbd5e1" font-weight="600">Total Issues:</text>
+      <text x="255" y="86" text-anchor="end" fill="#94a3b8" font-weight="800">0</text>
+
+      <!-- Contributed -->
+      <circle cx="6" cy="108" r="4" fill="#38bdf8">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.6s" begin="1.6s" repeatCount="indefinite" />
+      </circle>
+      <text x="20" y="112" fill="#cbd5e1" font-weight="600">Contributed to (1y):</text>
+      <text x="255" y="112" text-anchor="end" fill="#94a3b8" font-weight="800">0</text>
+
+      <!-- Animated Telemetry Progress Bar -->
+      <rect x="0" y="128" width="255" height="3" rx="1.5" fill="#1e293b" />
+      <rect x="0" y="128" width="142" height="3" rx="1.5" fill="url(#copperArc)">
+        <animate attributeName="width" values="110;168;110" dur="4.5s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <!-- 3D Animated Orbital Rank Core (C+) -->
+    <g transform="translate(390, 114)">
+      <circle cx="0" cy="0" r="76" fill="url(#gyroGlow)">
+        <animate attributeName="r" values="68;78;68" dur="4s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Tilted 3D Orbit 1 -->
+      <g transform="rotate(-24)">
+        <ellipse cx="0" cy="0" rx="66" ry="24" fill="none" stroke="#e08e6d" stroke-width="1.6" stroke-dasharray="10 6 4 6" opacity="0.85">
+          <animate attributeName="stroke-dashoffset" from="0" to="-104" dur="6s" repeatCount="indefinite" />
+        </ellipse>
+        <circle r="3.4" fill="#f59e0b" filter="url(#ghsGlow)">
+          <animateMotion dur="5s" repeatCount="indefinite" path="M -66 0 A 66 24 0 1 1 66 0 A 66 24 0 1 1 -66 0 Z" />
+        </circle>
+      </g>
+
+      <!-- Tilted 3D Orbit 2 -->
+      <g transform="rotate(28)">
+        <ellipse cx="0" cy="0" rx="60" ry="21" fill="none" stroke="#a78bfa" stroke-width="1.4" stroke-dasharray="26 10" opacity="0.78">
+          <animate attributeName="stroke-dashoffset" from="0" to="144" dur="7.5s" repeatCount="indefinite" />
+        </ellipse>
+        <circle r="3" fill="#38bdf8" filter="url(#ghsGlow)">
+          <animateMotion dur="4.2s" repeatCount="indefinite" path="M 60 0 A 60 21 0 1 0 -60 0 A 60 21 0 1 0 60 0 Z" />
+        </circle>
+      </g>
+
+      <!-- Vertical 3D Orbit 3 -->
+      <g transform="rotate(82)">
+        <ellipse cx="0" cy="0" rx="54" ry="18" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 7" opacity="0.45">
+          <animate attributeName="stroke-dashoffset" from="0" to="-88" dur="6s" repeatCount="indefinite" />
+        </ellipse>
+      </g>
+
+      <!-- 3D Extruded Floating Grade Core -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,2; 0,-4; 0,2" dur="3.6s" repeatCount="indefinite" />
+        <!-- 3D Bottom Extrusion Skirt -->
+        <ellipse cx="0" cy="7" rx="34" ry="26" fill="#3b0764" stroke="#6d28d9" stroke-width="1" />
+        <!-- 3D Top Face -->
+        <ellipse cx="0" cy="0" rx="34" ry="26" fill="url(#medFace)" stroke="url(#copperArc)" stroke-width="2.2" filter="url(#ghsGlow)" />
+        <text x="0" y="8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" font-weight="800" fill="#f8fafc">C+</text>
+      </g>
+
+      <text x="0" y="64" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#94a3b8" letter-spacing="1">3D RANK CORE</text>
+    </g>
+
+    <rect x="1" y="1" width="498" height="218" rx="13" fill="none" stroke="#1e293b" stroke-width="1.5" />
+  </g>
+</svg>
