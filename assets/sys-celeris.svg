@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 84" width="100%" height="100%">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#060607" />
-      <stop offset="60%" stop-color="#0d0d10" />
-      <stop offset="100%" stop-color="#0b0b0e" />
+      <stop offset="0%" stop-color="#070a14" />
+      <stop offset="60%" stop-color="#0c1222" />
+      <stop offset="100%" stop-color="#100b22" />
     </linearGradient>
     <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e4e4e7" stop-opacity="0" />
-      <stop offset="50%" stop-color="#e4e4e7" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#d4d4d8" stop-opacity="0" />
+      <stop offset="0%" stop-color="#e08e6d" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e08e6d" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
     </linearGradient>
     <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="2.2" result="blur" />
@@ -23,37 +23,37 @@
       <animate attributeName="x" values="-260;1060" dur="5.5s" begin="0.0s" repeatCount="indefinite" />
     </rect>
 
-    <rect x="0" y="14" width="4" height="56" rx="2" fill="#e4e4e7" filter="url(#glow)">
+    <rect x="0" y="14" width="4" height="56" rx="2" fill="#e08e6d" filter="url(#glow)">
       <animate attributeName="opacity" values="0.55;1;0.55" dur="2.8s" begin="0.0s" repeatCount="indefinite" />
     </rect>
 
-    <circle cx="24" cy="31" r="4.2" fill="#e4e4e7" filter="url(#glow)">
+    <circle cx="24" cy="31" r="4.2" fill="#e08e6d" filter="url(#glow)">
       <animate attributeName="r" values="3.5;5.2;3.5" dur="2.4s" begin="0.0s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0.65;1;0.65" dur="2.4s" begin="0.0s" repeatCount="indefinite" />
     </circle>
-    <text x="38" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="800" fill="#f4f4f5">Celeris</text>
-    <text x="38" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#a1a1aa">Supply-chain forecasting</text>
+    <text x="38" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="800" fill="#f8fafc">Celeris</text>
+    <text x="38" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">Supply-chain forecasting</text>
 
-    <text x="240" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#e4e4e7">58,219 forecasts</text>
-    <text x="240" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8">1,431 ms -&gt; 4.14 ms summary cache</text>
+    <text x="240" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#e08e6d">58,219 forecasts</text>
+    <text x="240" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#cbd5e1">1,431 ms -&gt; 4.14 ms summary cache</text>
 
-    <rect x="565" y="30" width="59" height="24" rx="6" fill="#111114" stroke="#27272a" stroke-width="1" /><text x="594.6" y="45.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8">Python</text>
-    <rect x="630" y="30" width="59" height="24" rx="6" fill="#111114" stroke="#27272a" stroke-width="1" /><text x="659.8" y="45.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8">SQLite</text>
-    <rect x="695" y="30" width="50" height="24" rx="6" fill="#111114" stroke="#27272a" stroke-width="1" /><text x="720.4" y="45.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8">HTTP</text>
+    <rect x="565" y="30" width="59" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" /><text x="594.6" y="45.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#cbd5e1">Python</text>
+    <rect x="630" y="30" width="59" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" /><text x="659.8" y="45.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#cbd5e1">SQLite</text>
+    <rect x="695" y="30" width="50" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" /><text x="720.4" y="45.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#cbd5e1">HTTP</text>
 
     <g transform="translate(836, 12)">
-      <rect x="0" y="0" width="144" height="60" rx="8" fill="#09090b" stroke="#27272a" stroke-width="1" />
+      <rect x="0" y="0" width="144" height="60" rx="8" fill="#090d16" stroke="#1e293b" stroke-width="1" />
       
-      <text x="10" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#a1a1aa">LATENCY // CACHE</text>
-      <rect x="10" y="24" width="124" height="7" rx="3.5" fill="#27272a" />
-      <rect x="10" y="24" width="120" height="7" rx="3.5" fill="#e4e4e7" filter="url(#glow)">
+      <text x="10" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#94a3b8">LATENCY // CACHE</text>
+      <rect x="10" y="24" width="124" height="7" rx="3.5" fill="#1e293b" />
+      <rect x="10" y="24" width="120" height="7" rx="3.5" fill="#e08e6d" filter="url(#glow)">
         <animate attributeName="width" values="120;14;14;120" keyTimes="0;0.45;0.85;1" dur="3.8s" repeatCount="indefinite" />
-        <animate attributeName="fill" values="#e4e4e7;#d4d4d8;#d4d4d8;#e4e4e7" keyTimes="0;0.45;0.85;1" dur="3.8s" repeatCount="indefinite" />
+        <animate attributeName="fill" values="#e08e6d;#22c55e;#22c55e;#e08e6d" keyTimes="0;0.45;0.85;1" dur="3.8s" repeatCount="indefinite" />
       </rect>
-      <text x="10" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#e4e4e7">-99.7% · 4.14 ms</text>
+      <text x="10" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#4ade80">-99.7% · 4.14 ms</text>
 
     </g>
 
-    <rect x="0.75" y="0.75" width="998.5" height="82.5" rx="10.5" fill="none" stroke="#27272a" stroke-width="1.3" />
+    <rect x="0.75" y="0.75" width="998.5" height="82.5" rx="10.5" fill="none" stroke="#1e293b" stroke-width="1.3" />
   </g>
 </svg>

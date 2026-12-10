@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 84" width="100%" height="100%">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#060607" />
-      <stop offset="60%" stop-color="#0d0d10" />
-      <stop offset="100%" stop-color="#0b0b0e" />
+      <stop offset="0%" stop-color="#070a14" />
+      <stop offset="60%" stop-color="#0c1222" />
+      <stop offset="100%" stop-color="#100b22" />
     </linearGradient>
     <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#b8b8c2" stop-opacity="0" />
-      <stop offset="50%" stop-color="#b8b8c2" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#d4d4d8" stop-opacity="0" />
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0" />
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
     </linearGradient>
     <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="2.2" result="blur" />
@@ -23,41 +23,41 @@
       <animate attributeName="x" values="-260;1060" dur="5.5s" begin="0.45s" repeatCount="indefinite" />
     </rect>
 
-    <rect x="0" y="14" width="4" height="56" rx="2" fill="#b8b8c2" filter="url(#glow)">
+    <rect x="0" y="14" width="4" height="56" rx="2" fill="#a78bfa" filter="url(#glow)">
       <animate attributeName="opacity" values="0.55;1;0.55" dur="2.8s" begin="0.45s" repeatCount="indefinite" />
     </rect>
 
-    <circle cx="24" cy="31" r="4.2" fill="#b8b8c2" filter="url(#glow)">
+    <circle cx="24" cy="31" r="4.2" fill="#a78bfa" filter="url(#glow)">
       <animate attributeName="r" values="3.5;5.2;3.5" dur="2.4s" begin="0.45s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0.65;1;0.65" dur="2.4s" begin="0.45s" repeatCount="indefinite" />
     </circle>
-    <text x="38" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="800" fill="#f4f4f5">VolatilityForge</text>
-    <text x="38" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#a1a1aa">Quantitative ML · SPY 5D</text>
+    <text x="38" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="800" fill="#f8fafc">VolatilityForge</text>
+    <text x="38" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">Quantitative ML · SPY 5D</text>
 
-    <text x="240" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#b8b8c2">-18.54% OOS QLIKE</text>
-    <text x="240" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8">Leak-free 5d walk-forward (1,196 dates)</text>
+    <text x="240" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#a78bfa">-18.54% OOS QLIKE</text>
+    <text x="240" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#cbd5e1">Leak-free 5d walk-forward (1,196 dates)</text>
 
-    <rect x="565" y="30" width="52" height="24" rx="6" fill="#111114" stroke="#27272a" stroke-width="1" /><text x="591.0" y="45.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8">GARCH</text>
-    <rect x="623" y="30" width="59" height="24" rx="6" fill="#111114" stroke="#27272a" stroke-width="1" /><text x="652.6" y="45.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8">HAR-RV</text>
-    <rect x="688" y="30" width="74" height="24" rx="6" fill="#111114" stroke="#27272a" stroke-width="1" /><text x="725.0" y="45.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d4d4d8">LightGBM</text>
+    <rect x="565" y="30" width="52" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" /><text x="591.0" y="45.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#cbd5e1">GARCH</text>
+    <rect x="623" y="30" width="59" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" /><text x="652.6" y="45.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#cbd5e1">HAR-RV</text>
+    <rect x="688" y="30" width="74" height="24" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" /><text x="725.0" y="45.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#cbd5e1">LightGBM</text>
 
     <g transform="translate(836, 12)">
-      <rect x="0" y="0" width="144" height="60" rx="8" fill="#09090b" stroke="#27272a" stroke-width="1" />
+      <rect x="0" y="0" width="144" height="60" rx="8" fill="#090d16" stroke="#1e293b" stroke-width="1" />
       
-      <text x="10" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#a1a1aa">OOS QLIKE WAVE</text>
-      <path d="M 10 42 C 35 20, 60 52, 85 30 C 105 18, 120 44, 134 34" fill="none" stroke="#b8b8c2" stroke-width="1.8" filter="url(#glow)">
+      <text x="10" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#94a3b8">OOS QLIKE WAVE</text>
+      <path d="M 10 42 C 35 20, 60 52, 85 30 C 105 18, 120 44, 134 34" fill="none" stroke="#a78bfa" stroke-width="1.8" filter="url(#glow)">
         <animate attributeName="d" dur="3.6s" repeatCount="indefinite" values="
           M 10 42 C 35 20, 60 52, 85 30 C 105 18, 120 44, 134 34;
           M 10 34 C 35 52, 60 20, 85 44 C 105 52, 120 22, 134 38;
           M 10 42 C 35 20, 60 52, 85 30 C 105 18, 120 44, 134 34" />
       </path>
-      <circle r="3" fill="#e4e4e7" filter="url(#glow)">
+      <circle r="3" fill="#e08e6d" filter="url(#glow)">
         <animateMotion dur="3.2s" repeatCount="indefinite" path="M 10 42 C 35 20, 60 52, 85 30 C 105 18, 120 44, 134 34" />
       </circle>
-      <text x="10" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#d4d4d8">-18.54% MEAN LOSS</text>
+      <text x="10" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#c4b5fd">-18.54% MEAN LOSS</text>
 
     </g>
 
-    <rect x="0.75" y="0.75" width="998.5" height="82.5" rx="10.5" fill="none" stroke="#27272a" stroke-width="1.3" />
+    <rect x="0.75" y="0.75" width="998.5" height="82.5" rx="10.5" fill="none" stroke="#1e293b" stroke-width="1.3" />
   </g>
 </svg>

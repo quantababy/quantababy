@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="100%" height="100%">
   <defs>
     <linearGradient id="actBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060607" />
-      <stop offset="50%" stop-color="#0b0b0d" />
-      <stop offset="100%" stop-color="#0a0a0c" />
+      <stop offset="0%" stop-color="#070a14" />
+      <stop offset="50%" stop-color="#0b1020" />
+      <stop offset="100%" stop-color="#100a1f" />
     </linearGradient>
     <linearGradient id="actLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e4e4e7" />
-      <stop offset="55%" stop-color="#b8b8c2" />
-      <stop offset="100%" stop-color="#d4d4d8" />
+      <stop offset="0%" stop-color="#e08e6d" />
+      <stop offset="55%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#38bdf8" />
     </linearGradient>
     <linearGradient id="actArea" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#71717a" stop-opacity="0.34" />
-      <stop offset="70%" stop-color="#e4e4e7" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#060607" stop-opacity="0" />
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.34" />
+      <stop offset="70%" stop-color="#e08e6d" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#070a14" stop-opacity="0" />
     </linearGradient>
     <linearGradient id="actScan" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#d4d4d8" stop-opacity="0" />
-      <stop offset="50%" stop-color="#b8b8c2" stop-opacity="0.24" />
-      <stop offset="100%" stop-color="#d4d4d8" stop-opacity="0" />
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
     </linearGradient>
     <filter id="actGlow" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="2.6" result="blur" />
@@ -29,12 +29,12 @@
   <g clip-path="url(#actClip)">
     <rect width="1000" height="320" fill="url(#actBg)" />
     <!-- Title -->
-    <circle cx="388" cy="33" r="4" fill="#e4e4e7" filter="url(#actGlow)">
+    <circle cx="388" cy="33" r="4" fill="#e08e6d" filter="url(#actGlow)">
       <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
     </circle>
-    <text x="506" y="38" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#b8b8c2">Live 31-Day Contribution Pulse</text>
+    <text x="506" y="38" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#a78bfa">Live 31-Day Contribution Pulse</text>
     <!-- Gridlines -->
-    <g stroke="#27272a" stroke-width="0.9" stroke-dasharray="2 4">
+    <g stroke="#1e293b" stroke-width="0.9" stroke-dasharray="2 4">
       <line x1="76.00" y1="74.00" x2="76.00" y2="266.00" />
       <line x1="105.53" y1="74.00" x2="105.53" y2="266.00" />
       <line x1="135.07" y1="74.00" x2="135.07" y2="266.00" />
@@ -77,7 +77,7 @@
       <line x1="76.00" y1="95.33" x2="962.00" y2="95.33" />
       <line x1="76.00" y1="74.00" x2="962.00" y2="74.00" />
     </g>
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#71717a">
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">
       <text x="64" y="270.00" text-anchor="end">0</text>
       <text x="64" y="248.67" text-anchor="end">5</text>
       <text x="64" y="227.33" text-anchor="end">10</text>
@@ -119,8 +119,8 @@
       <text x="902.93" y="286" text-anchor="middle">8</text>
       <text x="932.47" y="286" text-anchor="middle">9</text>
       <text x="962.00" y="286" text-anchor="middle">10</text>
-      <text x="519" y="306" text-anchor="middle" fill="#a1a1aa" font-size="11">Days</text>
-      <text x="24" y="170" text-anchor="middle" fill="#a1a1aa" font-size="11" transform="rotate(-90 24 170)">Contributions</text>
+      <text x="519" y="306" text-anchor="middle" fill="#94a3b8" font-size="11">Days</text>
+      <text x="24" y="170" text-anchor="middle" fill="#94a3b8" font-size="11" transform="rotate(-90 24 170)">Contributions</text>
     </g>
     <rect x="76" y="74" width="64" height="192" fill="url(#actScan)">
       <animate attributeName="x" values="40;940;40" dur="8s" repeatCount="indefinite" />
@@ -129,69 +129,69 @@
       <animate attributeName="opacity" values="0.72;1;0.72" dur="4.5s" repeatCount="indefinite" />
     </path>
     <path d="M 76.00,82.53 C 85.84,82.53 95.69,266.00 105.53,266.00 C 115.38,266.00 125.22,257.47 135.07,257.47 C 144.91,257.47 154.76,266.00 164.60,266.00 C 174.44,266.00 184.29,266.00 194.13,266.00 C 203.98,266.00 213.82,253.20 223.67,253.20 C 233.51,253.20 243.36,266.00 253.20,266.00 C 263.04,266.00 272.89,266.00 282.73,266.00 C 292.58,266.00 302.42,266.00 312.27,266.00 C 322.11,266.00 331.96,266.00 341.80,266.00 C 351.64,266.00 361.49,266.00 371.33,266.00 C 381.18,266.00 391.02,266.00 400.87,266.00 C 410.71,266.00 420.56,266.00 430.40,266.00 C 440.24,266.00 450.09,266.00 459.93,266.00 C 469.78,266.00 479.62,266.00 489.47,266.00 C 499.31,266.00 509.16,223.33 519.00,223.33 C 528.84,223.33 538.69,197.73 548.53,197.73 C 558.38,197.73 568.22,206.27 578.07,206.27 C 587.91,206.27 597.76,202.00 607.60,202.00 C 617.44,202.00 627.29,240.40 637.13,240.40 C 646.98,240.40 656.82,266.00 666.67,266.00 C 676.51,266.00 686.36,253.20 696.20,253.20 C 706.04,253.20 715.89,266.00 725.73,266.00 C 735.58,266.00 745.42,266.00 755.27,266.00 C 765.11,266.00 774.96,266.00 784.80,266.00 C 794.64,266.00 804.49,266.00 814.33,266.00 C 824.18,266.00 834.02,266.00 843.87,266.00 C 853.71,266.00 863.56,266.00 873.40,266.00 C 883.24,266.00 893.09,266.00 902.93,266.00 C 912.78,266.00 922.62,266.00 932.47,266.00 C 942.31,266.00 952.16,189.20 962.00,189.20" fill="none" stroke="url(#actLine)" stroke-width="2.6" stroke-linecap="round" />
-    <path d="M 76.00,82.53 C 85.84,82.53 95.69,266.00 105.53,266.00 C 115.38,266.00 125.22,257.47 135.07,257.47 C 144.91,257.47 154.76,266.00 164.60,266.00 C 174.44,266.00 184.29,266.00 194.13,266.00 C 203.98,266.00 213.82,253.20 223.67,253.20 C 233.51,253.20 243.36,266.00 253.20,266.00 C 263.04,266.00 272.89,266.00 282.73,266.00 C 292.58,266.00 302.42,266.00 312.27,266.00 C 322.11,266.00 331.96,266.00 341.80,266.00 C 351.64,266.00 361.49,266.00 371.33,266.00 C 381.18,266.00 391.02,266.00 400.87,266.00 C 410.71,266.00 420.56,266.00 430.40,266.00 C 440.24,266.00 450.09,266.00 459.93,266.00 C 469.78,266.00 479.62,266.00 489.47,266.00 C 499.31,266.00 509.16,223.33 519.00,223.33 C 528.84,223.33 538.69,197.73 548.53,197.73 C 558.38,197.73 568.22,206.27 578.07,206.27 C 587.91,206.27 597.76,202.00 607.60,202.00 C 617.44,202.00 627.29,240.40 637.13,240.40 C 646.98,240.40 656.82,266.00 666.67,266.00 C 676.51,266.00 686.36,253.20 696.20,253.20 C 706.04,253.20 715.89,266.00 725.73,266.00 C 735.58,266.00 745.42,266.00 755.27,266.00 C 765.11,266.00 774.96,266.00 784.80,266.00 C 794.64,266.00 804.49,266.00 814.33,266.00 C 824.18,266.00 834.02,266.00 843.87,266.00 C 853.71,266.00 863.56,266.00 873.40,266.00 C 883.24,266.00 893.09,266.00 902.93,266.00 C 912.78,266.00 922.62,266.00 932.47,266.00 C 942.31,266.00 952.16,189.20 962.00,189.20" fill="none" stroke="#f4f4f5" stroke-width="2.2" stroke-dasharray="44 180" opacity="0.65" filter="url(#actGlow)">
+    <path d="M 76.00,82.53 C 85.84,82.53 95.69,266.00 105.53,266.00 C 115.38,266.00 125.22,257.47 135.07,257.47 C 144.91,257.47 154.76,266.00 164.60,266.00 C 174.44,266.00 184.29,266.00 194.13,266.00 C 203.98,266.00 213.82,253.20 223.67,253.20 C 233.51,253.20 243.36,266.00 253.20,266.00 C 263.04,266.00 272.89,266.00 282.73,266.00 C 292.58,266.00 302.42,266.00 312.27,266.00 C 322.11,266.00 331.96,266.00 341.80,266.00 C 351.64,266.00 361.49,266.00 371.33,266.00 C 381.18,266.00 391.02,266.00 400.87,266.00 C 410.71,266.00 420.56,266.00 430.40,266.00 C 440.24,266.00 450.09,266.00 459.93,266.00 C 469.78,266.00 479.62,266.00 489.47,266.00 C 499.31,266.00 509.16,223.33 519.00,223.33 C 528.84,223.33 538.69,197.73 548.53,197.73 C 558.38,197.73 568.22,206.27 578.07,206.27 C 587.91,206.27 597.76,202.00 607.60,202.00 C 617.44,202.00 627.29,240.40 637.13,240.40 C 646.98,240.40 656.82,266.00 666.67,266.00 C 676.51,266.00 686.36,253.20 696.20,253.20 C 706.04,253.20 715.89,266.00 725.73,266.00 C 735.58,266.00 745.42,266.00 755.27,266.00 C 765.11,266.00 774.96,266.00 784.80,266.00 C 794.64,266.00 804.49,266.00 814.33,266.00 C 824.18,266.00 834.02,266.00 843.87,266.00 C 853.71,266.00 863.56,266.00 873.40,266.00 C 883.24,266.00 893.09,266.00 902.93,266.00 C 912.78,266.00 922.62,266.00 932.47,266.00 C 942.31,266.00 952.16,189.20 962.00,189.20" fill="none" stroke="#f8fafc" stroke-width="2.2" stroke-dasharray="44 180" opacity="0.65" filter="url(#actGlow)">
       <animate attributeName="stroke-dashoffset" from="0" to="-448" dur="4.2s" repeatCount="indefinite" />
     </path>
     <g>
-      <circle cx="76.00" cy="82.53" r="6" fill="none" stroke="#e4e4e7" stroke-width="1.2">
+      <circle cx="76.00" cy="82.53" r="6" fill="none" stroke="#e08e6d" stroke-width="1.2">
         <animate attributeName="r" values="4;11;4" dur="2.6s" begin="0.19s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0.85;0;0.85" dur="2.6s" begin="0.19s" repeatCount="indefinite" />
       </circle>
-      <circle cx="76.00" cy="82.53" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="105.53" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="135.07" cy="257.47" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="164.60" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="194.13" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="223.67" cy="253.20" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="253.20" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="282.73" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="312.27" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="341.80" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="371.33" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="400.87" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="430.40" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="459.93" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="489.47" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="519.00" cy="223.33" r="6" fill="none" stroke="#e4e4e7" stroke-width="1.2">
+      <circle cx="76.00" cy="82.53" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="105.53" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="135.07" cy="257.47" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="164.60" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="194.13" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="223.67" cy="253.20" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="253.20" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="282.73" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="312.27" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="341.80" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="371.33" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="400.87" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="430.40" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="459.93" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="489.47" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="519.00" cy="223.33" r="6" fill="none" stroke="#e08e6d" stroke-width="1.2">
         <animate attributeName="r" values="4;11;4" dur="2.6s" begin="1.30s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0.85;0;0.85" dur="2.6s" begin="1.30s" repeatCount="indefinite" />
       </circle>
-      <circle cx="519.00" cy="223.33" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="548.53" cy="197.73" r="6" fill="none" stroke="#e4e4e7" stroke-width="1.2">
+      <circle cx="519.00" cy="223.33" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="548.53" cy="197.73" r="6" fill="none" stroke="#e08e6d" stroke-width="1.2">
         <animate attributeName="r" values="4;11;4" dur="2.6s" begin="1.37s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0.85;0;0.85" dur="2.6s" begin="1.37s" repeatCount="indefinite" />
       </circle>
-      <circle cx="548.53" cy="197.73" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="578.07" cy="206.27" r="6" fill="none" stroke="#e4e4e7" stroke-width="1.2">
+      <circle cx="548.53" cy="197.73" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="578.07" cy="206.27" r="6" fill="none" stroke="#e08e6d" stroke-width="1.2">
         <animate attributeName="r" values="4;11;4" dur="2.6s" begin="1.45s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0.85;0;0.85" dur="2.6s" begin="1.45s" repeatCount="indefinite" />
       </circle>
-      <circle cx="578.07" cy="206.27" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="607.60" cy="202.00" r="6" fill="none" stroke="#e4e4e7" stroke-width="1.2">
+      <circle cx="578.07" cy="206.27" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="607.60" cy="202.00" r="6" fill="none" stroke="#e08e6d" stroke-width="1.2">
         <animate attributeName="r" values="4;11;4" dur="2.6s" begin="1.52s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0.85;0;0.85" dur="2.6s" begin="1.52s" repeatCount="indefinite" />
       </circle>
-      <circle cx="607.60" cy="202.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="637.13" cy="240.40" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="666.67" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="696.20" cy="253.20" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="725.73" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="755.27" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="784.80" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="814.33" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="843.87" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="873.40" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="902.93" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="932.47" cy="266.00" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
-      <circle cx="962.00" cy="189.20" r="6" fill="none" stroke="#e4e4e7" stroke-width="1.2">
+      <circle cx="607.60" cy="202.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="637.13" cy="240.40" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="666.67" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="696.20" cy="253.20" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="725.73" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="755.27" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="784.80" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="814.33" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="843.87" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="873.40" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="902.93" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="932.47" cy="266.00" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
+      <circle cx="962.00" cy="189.20" r="6" fill="none" stroke="#e08e6d" stroke-width="1.2">
         <animate attributeName="r" values="4;11;4" dur="2.6s" begin="2.40s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0.85;0;0.85" dur="2.6s" begin="2.40s" repeatCount="indefinite" />
       </circle>
-      <circle cx="962.00" cy="189.20" r="3.4" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1.2" />
+      <circle cx="962.00" cy="189.20" r="3.4" fill="#f8fafc" stroke="#e08e6d" stroke-width="1.2" />
     </g>
-    <circle r="4.5" fill="#d4d4d8" filter="url(#actGlow)">
+    <circle r="4.5" fill="#f59e0b" filter="url(#actGlow)">
       <animateMotion dur="7s" repeatCount="indefinite" path="M 76.00,82.53 C 85.84,82.53 95.69,266.00 105.53,266.00 C 115.38,266.00 125.22,257.47 135.07,257.47 C 144.91,257.47 154.76,266.00 164.60,266.00 C 174.44,266.00 184.29,266.00 194.13,266.00 C 203.98,266.00 213.82,253.20 223.67,253.20 C 233.51,253.20 243.36,266.00 253.20,266.00 C 263.04,266.00 272.89,266.00 282.73,266.00 C 292.58,266.00 302.42,266.00 312.27,266.00 C 322.11,266.00 331.96,266.00 341.80,266.00 C 351.64,266.00 361.49,266.00 371.33,266.00 C 381.18,266.00 391.02,266.00 400.87,266.00 C 410.71,266.00 420.56,266.00 430.40,266.00 C 440.24,266.00 450.09,266.00 459.93,266.00 C 469.78,266.00 479.62,266.00 489.47,266.00 C 499.31,266.00 509.16,223.33 519.00,223.33 C 528.84,223.33 538.69,197.73 548.53,197.73 C 558.38,197.73 568.22,206.27 578.07,206.27 C 587.91,206.27 597.76,202.00 607.60,202.00 C 617.44,202.00 627.29,240.40 637.13,240.40 C 646.98,240.40 656.82,266.00 666.67,266.00 C 676.51,266.00 686.36,253.20 696.20,253.20 C 706.04,253.20 715.89,266.00 725.73,266.00 C 735.58,266.00 745.42,266.00 755.27,266.00 C 765.11,266.00 774.96,266.00 784.80,266.00 C 794.64,266.00 804.49,266.00 814.33,266.00 C 824.18,266.00 834.02,266.00 843.87,266.00 C 853.71,266.00 863.56,266.00 873.40,266.00 C 883.24,266.00 893.09,266.00 902.93,266.00 C 912.78,266.00 922.62,266.00 932.47,266.00 C 942.31,266.00 952.16,189.20 962.00,189.20" />
     </circle>
-    <rect x="1" y="1" width="998" height="318" rx="13" fill="none" stroke="#27272a" stroke-width="1.5" />
+    <rect x="1" y="1" width="998" height="318" rx="13" fill="none" stroke="#1e293b" stroke-width="1.5" />
   </g>
 </svg>

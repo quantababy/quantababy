@@ -1,50 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="100%">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050506" />
-      <stop offset="50%" stop-color="#0b0b0d" />
-      <stop offset="100%" stop-color="#09090b" />
+      <stop offset="0%" stop-color="#060912" />
+      <stop offset="50%" stop-color="#0b1020" />
+      <stop offset="100%" stop-color="#0f0a1e" />
     </linearGradient>
 
     <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16" />
-      <stop offset="45%" stop-color="#a1a1aa" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#050506" stop-opacity="0" />
+      <stop offset="0%" stop-color="#e08e6d" stop-opacity="0.34" />
+      <stop offset="45%" stop-color="#7c3aed" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#060912" stop-opacity="0" />
     </radialGradient>
 
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f4f4f5" />
-      <stop offset="65%" stop-color="#e4e4e7" />
-      <stop offset="100%" stop-color="#e4e4e7" />
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="65%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#e08e6d" />
     </linearGradient>
 
     <linearGradient id="copperViolet" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#d4d4d8" />
-      <stop offset="50%" stop-color="#e4e4e7" />
-      <stop offset="100%" stop-color="#b8b8c2" />
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#e08e6d" />
+      <stop offset="100%" stop-color="#a78bfa" />
     </linearGradient>
 
     <linearGradient id="cyanViolet" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#d4d4d8" />
-      <stop offset="50%" stop-color="#a1a1aa" />
-      <stop offset="100%" stop-color="#e4e4e7" />
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#e08e6d" />
     </linearGradient>
 
     <linearGradient id="facetShade" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#e4e4e7" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#71717a" stop-opacity="0.06" />
+      <stop offset="0%" stop-color="#e08e6d" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.06" />
     </linearGradient>
 
     <linearGradient id="gridFade" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#a1a1aa" stop-opacity="0" />
-      <stop offset="40%" stop-color="#a1a1aa" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#e4e4e7" stop-opacity="0.32" />
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0" />
+      <stop offset="40%" stop-color="#8b5cf6" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#e08e6d" stop-opacity="0.32" />
     </linearGradient>
 
     <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e4e4e7" stop-opacity="0" />
-      <stop offset="50%" stop-color="#e4e4e7" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#e4e4e7" stop-opacity="0" />
+      <stop offset="0%" stop-color="#e08e6d" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e08e6d" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#e08e6d" stop-opacity="0" />
     </linearGradient>
 
     <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
@@ -90,12 +90,12 @@
       <line x1="0" y1="358" x2="1200" y2="358" opacity="0.65" />
 
       
-      <line x1="0" y1="254" x2="1200" y2="254" stroke="#e4e4e7" stroke-width="1.4">
+      <line x1="0" y1="254" x2="1200" y2="254" stroke="#e08e6d" stroke-width="1.4">
         <animate attributeName="y1" values="254;402" dur="3.6s" repeatCount="indefinite" />
         <animate attributeName="y2" values="254;402" dur="3.6s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0;0.7;0.35;0" dur="3.6s" repeatCount="indefinite" />
       </line>
-      <line x1="0" y1="254" x2="1200" y2="254" stroke="#b8b8c2" stroke-width="1.2">
+      <line x1="0" y1="254" x2="1200" y2="254" stroke="#a78bfa" stroke-width="1.2">
         <animate attributeName="y1" values="254;402" dur="3.6s" begin="1.8s" repeatCount="indefinite" />
         <animate attributeName="y2" values="254;402" dur="3.6s" begin="1.8s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0;0.6;0.3;0" dur="3.6s" begin="1.8s" repeatCount="indefinite" />
@@ -106,14 +106,14 @@
 
     
     <g transform="rotate(-24 920 195)">
-      <ellipse cx="920" cy="195" rx="192" ry="62" fill="none" stroke="#e4e4e7" stroke-width="2.2" stroke-dasharray="14 6 3 6 24 8" opacity="0.85">
+      <ellipse cx="920" cy="195" rx="192" ry="62" fill="none" stroke="#e08e6d" stroke-width="2.2" stroke-dasharray="14 6 3 6 24 8" opacity="0.85">
         <animate attributeName="stroke-dashoffset" from="0" to="-244" dur="9s" repeatCount="indefinite" />
       </ellipse>
-      <ellipse cx="920" cy="195" rx="174" ry="54" fill="none" stroke="#3f3f46" stroke-width="1" stroke-dasharray="2 5" opacity="0.7">
+      <ellipse cx="920" cy="195" rx="174" ry="54" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="2 5" opacity="0.7">
         <animate attributeName="stroke-dashoffset" from="0" to="140" dur="14s" repeatCount="indefinite" />
       </ellipse>
       
-      <circle r="4.5" fill="#d4d4d8" filter="url(#glow)">
+      <circle r="4.5" fill="#f59e0b" filter="url(#glow)">
         <animateMotion dur="7s" repeatCount="indefinite" path="M 728 195 A 192 62 0 1 1 1112 195 A 192 62 0 1 1 728 195 Z" />
       </circle>
     </g>
@@ -124,17 +124,17 @@
         <animate attributeName="stroke-dashoffset" from="0" to="264" dur="11s" repeatCount="indefinite" />
       </ellipse>
       
-      <circle r="3.8" fill="#b8b8c2" filter="url(#glow)">
+      <circle r="3.8" fill="#a78bfa" filter="url(#glow)">
         <animateMotion dur="5.5s" repeatCount="indefinite" path="M 1086 195 A 166 54 0 1 0 754 195 A 166 54 0 1 0 1086 195 Z" />
       </circle>
     </g>
 
     
     <g transform="rotate(76 920 195)">
-      <ellipse cx="920" cy="195" rx="142" ry="44" fill="none" stroke="#d4d4d8" stroke-width="1.1" stroke-dasharray="6 10" opacity="0.5">
+      <ellipse cx="920" cy="195" rx="142" ry="44" fill="none" stroke="#38bdf8" stroke-width="1.1" stroke-dasharray="6 10" opacity="0.5">
         <animate attributeName="stroke-dashoffset" from="0" to="-160" dur="8s" repeatCount="indefinite" />
       </ellipse>
-      <circle r="3" fill="#d4d4d8" filter="url(#glow)">
+      <circle r="3" fill="#38bdf8" filter="url(#glow)">
         <animateMotion dur="6.2s" repeatCount="indefinite" path="M 778 195 A 142 44 0 1 1 1062 195 A 142 44 0 1 1 778 195 Z" />
       </circle>
     </g>
@@ -161,7 +161,7 @@
     </path>
 
     
-    <path fill="none" stroke="#d4d4d8" stroke-width="1.2" opacity="0.85">
+    <path fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.85">
       <animate attributeName="d" dur="4.2s" repeatCount="indefinite" values="
         M 920 210 L 884 195 L 920 180 L 956 195 Z M 920 155 L 920 210 M 920 155 L 884 195 M 920 155 L 920 180 M 920 155 L 956 195 M 920 235 L 920 210 M 920 235 L 884 195 M 920 235 L 920 180 M 920 235 L 956 195;
         M 933.8 208.9 L 886.8 200.7 L 906.2 181.1 L 953.2 189.3 Z M 920 155 L 933.8 208.9 M 920 155 L 886.8 200.7 M 920 155 L 906.2 181.1 M 920 155 L 953.2 189.3 M 920 235 L 933.8 208.9 M 920 235 L 886.8 200.7 M 920 235 L 906.2 181.1 M 920 235 L 953.2 189.3;
@@ -171,7 +171,7 @@
     </path>
 
     
-    <circle cx="920" cy="195" r="5" fill="#f4f4f5" filter="url(#glow)">
+    <circle cx="920" cy="195" r="5" fill="#f8fafc" filter="url(#glow)">
       <animate attributeName="r" values="4;7;4" dur="2.2s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0.7;1;0.7" dur="2.2s" repeatCount="indefinite" />
     </circle>
@@ -183,10 +183,10 @@
     </rect>
 
     
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#71717a">
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748b">
       <text x="1038" y="88">Z-AXIS // +25.0°</text>
       <text x="745" y="330">SPY 5D OOS · N=1,196</text>
-      <text x="1028" y="330" fill="#e4e4e7">QLIKE -18.54%</text>
+      <text x="1028" y="330" fill="#e08e6d">QLIKE -18.54%</text>
     </g>
 
     
@@ -202,15 +202,15 @@
     </rect>
 
     
-    <text x="54" y="185" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#d4d4d8" letter-spacing="0.8">
+    <text x="54" y="185" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#cbd5e1" letter-spacing="0.8">
       FORECASTING SYSTEMS  ·  LOW-LATENCY BACKENDS  ·  APPLIED ML
     </text>
 
     
-    <rect x="54" y="212" width="600" height="48" rx="8" fill="#09090b" stroke="#27272a" stroke-width="1.2" />
-    <text x="72" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#e4e4e7" font-weight="700">$</text>
+    <rect x="54" y="212" width="600" height="48" rx="8" fill="#090d16" stroke="#1e293b" stroke-width="1.2" />
+    <text x="72" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#e08e6d" font-weight="700">$</text>
 
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e4e4e7">
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e2e8f0">
       <text x="90" y="241" opacity="0">
         VolatilityForge  ·  1,196 OOS dates  ·  -18.54% mean QLIKE
         <animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.03;0.22;0.25;1" values="0;1;1;0;0" />
@@ -230,30 +230,30 @@
     </g>
 
     
-    <rect x="632" y="229" width="8" height="15" rx="1" fill="#e4e4e7">
+    <rect x="632" y="229" width="8" height="15" rx="1" fill="#e08e6d">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" repeatCount="indefinite" />
     </rect>
 
     
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-      <rect x="54" y="286" width="138" height="58" rx="8" fill="#111114" fill-opacity="0.72" stroke="#27272a" />
-      <text x="68" y="309" font-size="16" font-weight="700" fill="#e4e4e7">-18.54%</text>
-      <text x="68" y="329" font-size="10.5" fill="#a1a1aa">OOS QLIKE LOSS</text>
+      <rect x="54" y="286" width="138" height="58" rx="8" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b" />
+      <text x="68" y="309" font-size="16" font-weight="700" fill="#e08e6d">-18.54%</text>
+      <text x="68" y="329" font-size="10.5" fill="#94a3b8">OOS QLIKE LOSS</text>
 
-      <rect x="206" y="286" width="138" height="58" rx="8" fill="#111114" fill-opacity="0.72" stroke="#27272a" />
-      <text x="220" y="309" font-size="16" font-weight="700" fill="#b8b8c2">4.14 ms</text>
-      <text x="220" y="329" font-size="10.5" fill="#a1a1aa">SUMMARY CACHE</text>
+      <rect x="206" y="286" width="138" height="58" rx="8" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b" />
+      <text x="220" y="309" font-size="16" font-weight="700" fill="#a78bfa">4.14 ms</text>
+      <text x="220" y="329" font-size="10.5" fill="#94a3b8">SUMMARY CACHE</text>
 
-      <rect x="358" y="286" width="138" height="58" rx="8" fill="#111114" fill-opacity="0.72" stroke="#27272a" />
-      <text x="372" y="309" font-size="16" font-weight="700" fill="#d4d4d8">0.2 ms</text>
-      <text x="372" y="329" font-size="10.5" fill="#a1a1aa">LLM FIREWALL</text>
+      <rect x="358" y="286" width="138" height="58" rx="8" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b" />
+      <text x="372" y="309" font-size="16" font-weight="700" fill="#38bdf8">0.2 ms</text>
+      <text x="372" y="329" font-size="10.5" fill="#94a3b8">LLM FIREWALL</text>
 
-      <rect x="510" y="286" width="144" height="58" rx="8" fill="#111114" fill-opacity="0.72" stroke="#27272a" />
-      <text x="524" y="309" font-size="16" font-weight="700" fill="#f4f4f5">451</text>
-      <text x="524" y="329" font-size="10.5" fill="#a1a1aa">PASSING TESTS</text>
+      <rect x="510" y="286" width="144" height="58" rx="8" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b" />
+      <text x="524" y="309" font-size="16" font-weight="700" fill="#f8fafc">451</text>
+      <text x="524" y="329" font-size="10.5" fill="#94a3b8">PASSING TESTS</text>
     </g>
 
     
-    <rect x="1" y="1" width="1198" height="398" rx="15" fill="none" stroke="#27272a" stroke-width="1.5" />
+    <rect x="1" y="1" width="1198" height="398" rx="15" fill="none" stroke="#1e293b" stroke-width="1.5" />
   </g>
 </svg>
