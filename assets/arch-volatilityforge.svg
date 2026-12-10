@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 72" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070a14" />
+      <stop offset="65%" stop-color="#0c1222" />
+      <stop offset="100%" stop-color="#110b22" />
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0" />
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <clipPath id="clip"><rect x="0" y="0" width="1000" height="72" rx="10" /></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="72" fill="url(#bg)" />
+    <rect x="-220" y="0" width="200" height="72" fill="url(#sweep)">
+      <animate attributeName="x" values="-220;1040" dur="5.2s" begin="0.4s" repeatCount="indefinite" />
+    </rect>
+    <rect x="0" y="12" width="3.5" height="48" rx="1.75" fill="#a78bfa" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.6s" begin="0.4s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Title + Breakdown -->
+    <circle cx="22" cy="24" r="3.5" fill="#a78bfa" filter="url(#glow)">
+      <animate attributeName="r" values="2.8;4.4;2.8" dur="2.2s" begin="0.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="34" y="28">
+      <tspan font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#a78bfa">VolatilityForge:</tspan>
+      <tspan dx="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#e2e8f0">Leak-free 5-day walk-forward across EWMA, GARCH,</tspan>
+    </text>
+    <text x="34" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#94a3b8">HAR-RV, and LightGBM (-18.54% OOS QLIKE)</text>
+
+    <!-- Animated Architecture Pipeline -->
+    <g transform="translate(650, 10)">
+      <rect x="0" y="0" width="215" height="52" rx="7" fill="#090d16" stroke="#1e293b" stroke-width="1" />
+      
+      <rect x="14" y="14" width="186" height="12" rx="3" fill="#1e293b" />
+      <rect x="16" y="15" width="76" height="10" rx="2" fill="#7c3aed" opacity="0.85">
+        <animate attributeName="x" values="16;56;16" dur="4s" repeatCount="indefinite" />
+      </rect>
+      <rect x="96" y="15" width="22" height="10" rx="2" fill="#e08e6d">
+        <animate attributeName="x" values="96;136;96" dur="4s" repeatCount="indefinite" />
+      </rect>
+      <rect x="122" y="15" width="26" height="10" rx="2" fill="#38bdf8">
+        <animate attributeName="x" values="122;162;122" dur="4s" repeatCount="indefinite" />
+      </rect>
+      <text x="107" y="44" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#c4b5fd">TRAIN | 5D RESOLVE | OOS</text>
+
+    </g>
+
+    <!-- Proof Artifact Pill -->
+    <g transform="translate(876, 20)">
+      <rect x="0" y="0" width="110" height="32" rx="7" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.65" stroke-width="1.1" />
+      <text x="55" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#a78bfa">OOS CSV ↗</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="998.5" height="70.5" rx="9.5" fill="none" stroke="#1e293b" stroke-width="1.2" />
+  </g>
+</svg>

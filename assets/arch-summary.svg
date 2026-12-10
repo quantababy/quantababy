@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 40" width="560" height="40">
+  <defs>
+    <linearGradient id="sumBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="sumSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e08e6d" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e08e6d" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
+    </linearGradient>
+    <filter id="sumGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <clipPath id="sumClip"><rect x="0" y="0" width="560" height="40" rx="9" /></clipPath>
+  </defs>
+  <g clip-path="url(#sumClip)">
+    <rect width="560" height="40" fill="url(#sumBg)" />
+    <circle cx="22" cy="20" r="4" fill="#e08e6d" filter="url(#sumGlow)">
+      <animate attributeName="r" values="3;4.8;3" dur="2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="36" y="24.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">
+      Inspect architecture highlights &amp; proofs
+    </text>
+    <rect x="442" y="9" width="104" height="22" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="494" y="23.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#a78bfa">5 ARTIFACTS ▾</text>
+    <rect x="-140" y="37.5" width="160" height="2.5" fill="url(#sumSweep)">
+      <animate attributeName="x" values="-160;560" dur="3.8s" repeatCount="indefinite" />
+    </rect>
+    <rect x="0.75" y="0.75" width="558.5" height="38.5" rx="8.5" fill="none" stroke="#1e293b" stroke-width="1.2" />
+  </g>
+</svg>

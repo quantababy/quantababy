@@ -100,15 +100,27 @@
 </p>
 
 <details>
-<summary><strong>Inspect architecture highlights &amp; proofs</strong>  <sub>(1-line breakdowns &amp; artifacts)</sub></summary>
+<summary><img src="./assets/arch-summary.svg" width="460" alt="Inspect architecture highlights &amp; proofs" /></summary>
 
 <br>
 
-* **Celeris:** Revision-keyed cache invalidates SQLite exception summaries deterministically on planner edits (`-99.7%` warm HTTP latency) · [Cache Commit](https://github.com/quantababy/celeris/commit/03d14d0696a80396d1b17ac5924a98c8504bbe90).
-* **VolatilityForge:** Leak-free 5-day walk-forward evaluation across EWMA, GARCH, HAR-RV, and LightGBM (`-18.54%` OOS QLIKE) · [OOS CSV](https://github.com/quantababy/VolatilityForge/blob/3a1ce3338630b485a5e5d87cea69a48bb19cf679/reports/har_rv_five_day_oos_smearing_experiment.csv).
-* **AEGIS:** Defense Guard V2 chains Shannon entropy, Base64 decoding, cosine similarity, and DAG red-teaming with live SSE telemetry · [Source](https://github.com/quantababy/aegis).
-* **BumpGuard:** In-memory tarball extraction diffs ASTs between npm releases to flag only newly introduced risky behaviors · [ADR-001](https://github.com/quantababy/bumpguard/blob/HEAD/docs/decisions/001-diff-first-architecture.md).
-* **VeritasChain:** Trie/heap claim deduplication + LangChain/FAISS RAG + PyTorch Geometric GNN trust scoring + IPFS/Solidity provenance · [Source](https://github.com/quantababy/veritaschain).
+<p align="center">
+  <a href="https://github.com/quantababy/celeris/commit/03d14d0696a80396d1b17ac5924a98c8504bbe90">
+    <img src="./assets/arch-celeris.svg" width="100%" alt="Celeris architecture highlight and cache commit proof" />
+  </a>
+  <a href="https://github.com/quantababy/VolatilityForge/blob/3a1ce3338630b485a5e5d87cea69a48bb19cf679/reports/har_rv_five_day_oos_smearing_experiment.csv">
+    <img src="./assets/arch-volatilityforge.svg" width="100%" alt="VolatilityForge architecture highlight and OOS CSV proof" />
+  </a>
+  <a href="https://github.com/quantababy/aegis">
+    <img src="./assets/arch-aegis.svg" width="100%" alt="AEGIS architecture highlight and source proof" />
+  </a>
+  <a href="https://github.com/quantababy/bumpguard/blob/HEAD/docs/decisions/001-diff-first-architecture.md">
+    <img src="./assets/arch-bumpguard.svg" width="100%" alt="BumpGuard architecture highlight and ADR-001 proof" />
+  </a>
+  <a href="https://github.com/quantababy/veritaschain">
+    <img src="./assets/arch-veritaschain.svg" width="100%" alt="VeritasChain architecture highlight and source proof" />
+  </a>
+</p>
 
 </details>
 

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 72" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070a14" />
+      <stop offset="65%" stop-color="#0c1222" />
+      <stop offset="100%" stop-color="#110b22" />
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <clipPath id="clip"><rect x="0" y="0" width="1000" height="72" rx="10" /></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="72" fill="url(#bg)" />
+    <rect x="-220" y="0" width="200" height="72" fill="url(#sweep)">
+      <animate attributeName="x" values="-220;1040" dur="5.2s" begin="0.8s" repeatCount="indefinite" />
+    </rect>
+    <rect x="0" y="12" width="3.5" height="48" rx="1.75" fill="#38bdf8" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.6s" begin="0.8s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Title + Breakdown -->
+    <circle cx="22" cy="24" r="3.5" fill="#38bdf8" filter="url(#glow)">
+      <animate attributeName="r" values="2.8;4.4;2.8" dur="2.2s" begin="0.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="34" y="28">
+      <tspan font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#38bdf8">AEGIS:</tspan>
+      <tspan dx="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#e2e8f0">Defense Guard V2 chains Shannon entropy, Base64,</tspan>
+    </text>
+    <text x="34" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#94a3b8">Cosine similarity &amp; DAG red-teaming with SSE telemetry</text>
+
+    <!-- Animated Architecture Pipeline -->
+    <g transform="translate(650, 10)">
+      <rect x="0" y="0" width="215" height="52" rx="7" fill="#090d16" stroke="#1e293b" stroke-width="1" />
+      
+      <line x1="22" y1="22" x2="192" y2="22" stroke="#1e293b" stroke-width="1.8" />
+      <circle cx="28" cy="22" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.4" />
+      <circle cx="80" cy="22" r="5" fill="#0f172a" stroke="#a78bfa" stroke-width="1.4" />
+      <circle cx="132" cy="22" r="5" fill="#0f172a" stroke="#e08e6d" stroke-width="1.4" />
+      <circle cx="184" cy="22" r="5" fill="#0f172a" stroke="#4ade80" stroke-width="1.4" />
+      <circle r="3.2" fill="#38bdf8" filter="url(#glow)">
+        <animateMotion dur="2.0s" repeatCount="indefinite" path="M 28 22 L 80 22 L 132 22 L 184 22" />
+      </circle>
+      <text x="107" y="44" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#38bdf8">ENTROPY · B64 · COSINE · DAG</text>
+
+    </g>
+
+    <!-- Proof Artifact Pill -->
+    <g transform="translate(876, 20)">
+      <rect x="0" y="0" width="110" height="32" rx="7" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.1" />
+      <text x="55" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#38bdf8">Source ↗</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="998.5" height="70.5" rx="9.5" fill="none" stroke="#1e293b" stroke-width="1.2" />
+  </g>
+</svg>
