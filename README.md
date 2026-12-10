@@ -2,7 +2,7 @@
 
 <!-- 1. CUSTOM 3D ANIMATED HERO (SELF-HOSTED IN YOUR REPO) -->
 <p align="center">
-  <a href="#forecast-dial">
+  <a href="#systems">
     <img src="./assets/hero.svg" width="100%" alt="Prabhat Tiwari · 3D Rotating Forecast Gyroscope and Live Telemetry" />
   </a>
 </p>
@@ -32,7 +32,6 @@
 <!-- 3. QUICK JUMP DOCK -->
 <p align="center">
   <a href="#telemetry"><kbd> ⚡ Live Monitor </kbd></a> 
-  <a href="#forecast-dial"><kbd> ◎ Forecast Dial </kbd></a> 
   <a href="#systems"><kbd> ⌘ Systems & Proofs </kbd></a> 
   <a href="#stack"><kbd> ◈ Stack </kbd></a>
 </p>
@@ -52,10 +51,10 @@
 
 <p align="center">
   <a href="https://leetcode.com/u/prabhat_4884/">
-    <img height="195" src="https://leetcard.jacoblin.cool/prabhat_4884?theme=dark&font=JetBrains%20Mono&ext=contest" alt="LeetCode Real-Time Stats" />
+    <img width="48%" src="./assets/leetcode-stats.svg" alt="LeetCode Real-Time Stats" />
   </a>
   <a href="https://www.geeksforgeeks.org/profile/quantababy?tab=activity">
-    <img height="195" src="https://gfgstatscard.vercel.app/quantababy?theme=dark&streak=current" alt="GeeksforGeeks Real-Time Stats" />
+    <img width="48%" src="./assets/gfg-stats.svg" alt="GeeksforGeeks Real-Time Stats" />
   </a>
 </p>
 
@@ -75,42 +74,6 @@
 </p>
 
 ---
-
-<a id="forecast-dial"></a>
-
-<!-- 5. YOUR 1-OF-1 ADAPTIVE FORECAST DIAL ART + INTERACTIVE REVEAL -->
-### ◎ Interactive Artifact · 1,196 SPY Variance Forecasts
-
-<p align="center">
-  <a href="https://github.com/quantababy/VolatilityForge">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/forecast-dial/cover-dark.png">
-      <img width="920" alt="Radial plot of 1,196 VolatilityForge SPY forecast dates" src="./assets/forecast-dial/cover-light.png">
-    </picture>
-  </a>
-</p>
-
-> **Puzzle:** A HAR-RV bias correction cut mean out-of-sample QLIKE loss by **18.54%** across 1,196 dates. Did it win on most days?
-
-<details>
-<summary><strong>Click to reveal the win rate & regime split</strong></summary>
-
-<br>
-
-**No — it won on 496 of 1,196 dates (41.5%).** Thick copper strokes = correction wins; fine strokes = baseline wins (start at 12 o'clock on the inner ring, read clockwise, step out 1 ring every 52 dates).
-
-| Realized Variance Regime | Baseline QLIKE | Corrected QLIKE | Delta |
-| :--- | ---: | ---: | ---: |
-| Calm (lowest third) | `0.303` | `0.496` | `+63.96%` |
-| Normal (middle third) | `0.155` | `0.140` | `-9.68%` |
-| Stress (highest third) | `0.914` | `0.481` | `-47.36%` |
-
-Tail gains masked calm-regime drift, so the correction stayed experimental.
-→ [Date-by-date CSV](https://github.com/quantababy/VolatilityForge/blob/3a1ce3338630b485a5e5d87cea69a48bb19cf679/reports/har_rv_five_day_oos_smearing_experiment.csv) · [Regime CSV](https://github.com/quantababy/VolatilityForge/blob/3a1ce3338630b485a5e5d87cea69a48bb19cf679/reports/har_rv_five_day_oos_smearing_regime_analysis.csv)
-
-</details>
-
-<br>
 
 <!-- 6. CUSTOM 3D ANIMATED SURFACE MANIFOLD (SELF-HOSTED IN YOUR REPO) -->
 <p align="center">
