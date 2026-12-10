@@ -3,7 +3,7 @@
 <!-- 1. CUSTOM 3D ANIMATED HERO (SELF-HOSTED IN YOUR REPO) -->
 <p align="center">
   <a href="#systems">
-    <img src="./assets/hero.svg" width="100%" alt="Prabhat Tiwari · 3D Rotating Forecast Gyroscope and Live Telemetry" />
+    <img src="./assets/hero.svg?v=color" width="100%" alt="Prabhat Tiwari · 3D Rotating Forecast Gyroscope and Live Telemetry" />
   </a>
 </p>
 
@@ -51,25 +51,25 @@
 
 <p align="center">
   <a href="https://leetcode.com/u/prabhat_4884/">
-    <img width="48%" src="./assets/leetcode-stats.svg" alt="LeetCode Real-Time Stats" />
+    <img width="48%" src="./assets/leetcode-stats.svg?v=color" alt="LeetCode Real-Time Stats" />
   </a>
   <a href="https://www.geeksforgeeks.org/profile/quantababy?tab=activity">
-    <img width="48%" src="./assets/gfg-stats.svg" alt="GeeksforGeeks Real-Time Stats" />
+    <img width="48%" src="./assets/gfg-stats.svg?v=color" alt="GeeksforGeeks Real-Time Stats" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/quantababy">
-    <img width="48%" src="./assets/github-streak.svg" alt="GitHub Animated Streak" />
+    <img width="48%" src="./assets/github-streak.svg?v=color" alt="GitHub Animated Streak" />
   </a>
   <a href="https://github.com/quantababy">
-    <img width="48%" src="./assets/github-stats.svg" alt="GitHub Live Stats" />
+    <img width="48%" src="./assets/github-stats.svg?v=color" alt="GitHub Live Stats" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/quantababy">
-    <img width="100%" src="./assets/github-activity.svg" alt="GitHub Live Activity Graph" />
+    <img width="100%" src="./assets/github-activity.svg?v=color" alt="GitHub Live Activity Graph" />
   </a>
 </p>
 
@@ -81,21 +81,21 @@
 ### ⌘ Selected Systems & Benchmarks
 
 <p align="center">
-  <img src="./assets/systems-header.svg" width="100%" alt="Selected Systems Header" />
+  <img src="./assets/systems-header.svg?v=color" width="100%" alt="Selected Systems Header" />
   <a href="https://github.com/quantababy/celeris">
-    <img src="./assets/sys-celeris.svg" width="100%" alt="Celeris — Supply-chain forecasting: 58,219 forecasts, 1,431 ms to 4.14 ms cache" />
+    <img src="./assets/sys-celeris.svg?v=color" width="100%" alt="Celeris — Supply-chain forecasting: 58,219 forecasts, 1,431 ms to 4.14 ms cache" />
   </a>
   <a href="https://github.com/quantababy/VolatilityForge">
-    <img src="./assets/sys-volatilityforge.svg" width="100%" alt="VolatilityForge — Quantitative ML: -18.54% OOS QLIKE across 1,196 walk-forward dates" />
+    <img src="./assets/sys-volatilityforge.svg?v=color" width="100%" alt="VolatilityForge — Quantitative ML: -18.54% OOS QLIKE across 1,196 walk-forward dates" />
   </a>
   <a href="https://github.com/quantababy/aegis">
-    <img src="./assets/sys-aegis.svg" width="100%" alt="AEGIS — LLM security gateway: 0.2-0.7 ms prompt triage across 6 threat classes" />
+    <img src="./assets/sys-aegis.svg?v=color" width="100%" alt="AEGIS — LLM security gateway: 0.2-0.7 ms prompt triage across 6 threat classes" />
   </a>
   <a href="https://github.com/quantababy/bumpguard">
-    <img src="./assets/sys-bumpguard.svg" width="100%" alt="BumpGuard — Supply-chain DevSecOps: diff-first npm AST risk scoring on PRs" />
+    <img src="./assets/sys-bumpguard.svg?v=color" width="100%" alt="BumpGuard — Supply-chain DevSecOps: diff-first npm AST risk scoring on PRs" />
   </a>
   <a href="https://github.com/quantababy/veritaschain">
-    <img src="./assets/sys-veritaschain.svg" width="100%" alt="VeritasChain — AI provenance & GNN: 451 passing unit tests and on-chain proofs" />
+    <img src="./assets/sys-veritaschain.svg?v=color" width="100%" alt="VeritasChain — AI provenance & GNN: 451 passing unit tests and on-chain proofs" />
   </a>
 </p>
 
@@ -105,5 +105,5 @@
 
 <!-- 8. VISUAL STACK GRID -->
 <p align="center">
-  <img src="./assets/stack-floating.svg" width="840" alt="Engineering Stack" />
+  <img src="./assets/stack-floating.svg?v=color" width="840" alt="Engineering Stack" />
 </p>
