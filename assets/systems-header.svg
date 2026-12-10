@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 38" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hdrBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="hdrSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e08e6d" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e08e6d" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="hdrClip"><rect x="0" y="0" width="1000" height="38" rx="9" /></clipPath>
+  </defs>
+  <g clip-path="url(#hdrClip)">
+    <rect width="1000" height="38" fill="url(#hdrBg)" />
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#94a3b8" letter-spacing="1.2">
+      <text x="26" y="23">SYSTEM</text>
+      <text x="240" y="23">MEASURED IMPACT</text>
+      <text x="565" y="23">CORE STACK</text>
+      <text x="908" y="23" text-anchor="middle">LIVE SIGNAL</text>
+    </g>
+    <rect x="-180" y="35.5" width="220" height="2.5" fill="url(#hdrSweep)">
+      <animate attributeName="x" values="-220;1000" dur="4.8s" repeatCount="indefinite" />
+    </rect>
+    <rect x="0.75" y="0.75" width="998.5" height="36.5" rx="8.5" fill="none" stroke="#1e293b" stroke-width="1.2" />
+  </g>
+</svg>

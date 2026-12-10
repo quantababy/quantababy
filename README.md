@@ -77,26 +77,38 @@
 
 <a id="systems"></a>
 
-<!-- 7. COMPACT PROOF-FIRST SYSTEMS MATRIX -->
+<!-- 7. ANIMATED PROOF-FIRST SYSTEMS MATRIX -->
 ### ⌘ Selected Systems & Benchmarks
 
-| System | Measured Impact | Core Stack | Inspect |
-| :--- | :--- | :--- | :--- |
-| [**Celeris**](https://github.com/quantababy/celeris) | `58,219` forecasts · `1,431 ms → 4.14 ms` cache | `Python` `SQLite` `HTTP` | [Cache Commit](https://github.com/quantababy/celeris/commit/03d14d0696a80396d1b17ac5924a98c8504bbe90) |
-| [**VolatilityForge**](https://github.com/quantababy/VolatilityForge) | `-18.54%` OOS QLIKE · leak-free 5d walk-forward | `GARCH` `HAR-RV` `LightGBM` | [OOS CSV](https://github.com/quantababy/VolatilityForge/blob/3a1ce3338630b485a5e5d87cea69a48bb19cf679/reports/har_rv_five_day_oos_smearing_experiment.csv) |
-| [**AEGIS**](https://github.com/quantababy/aegis) | `0.2–0.7 ms` prompt firewall · `6` threat classes | `FastAPI` `SSE` `React` | [Source](https://github.com/quantababy/aegis) |
-| [**BumpGuard**](https://github.com/quantababy/bumpguard) | Diff-first npm AST risk scanner in CI/CD | `Python` `AST` `Actions` | [ADR-001](https://github.com/quantababy/bumpguard/blob/HEAD/docs/decisions/001-diff-first-architecture.md) |
-| [**VeritasChain**](https://github.com/quantababy/veritaschain) | `451` passing unit tests · on-chain proofs | `PyTorch GNN` `FAISS` `Solidity` | [Source](https://github.com/quantababy/veritaschain) |
+<p align="center">
+  <img src="./assets/systems-header.svg" width="100%" alt="Selected Systems Header" />
+  <a href="https://github.com/quantababy/celeris">
+    <img src="./assets/sys-celeris.svg" width="100%" alt="Celeris — Supply-chain forecasting: 58,219 forecasts, 1,431 ms to 4.14 ms cache" />
+  </a>
+  <a href="https://github.com/quantababy/VolatilityForge">
+    <img src="./assets/sys-volatilityforge.svg" width="100%" alt="VolatilityForge — Quantitative ML: -18.54% OOS QLIKE across 1,196 walk-forward dates" />
+  </a>
+  <a href="https://github.com/quantababy/aegis">
+    <img src="./assets/sys-aegis.svg" width="100%" alt="AEGIS — LLM security gateway: 0.2-0.7 ms prompt triage across 6 threat classes" />
+  </a>
+  <a href="https://github.com/quantababy/bumpguard">
+    <img src="./assets/sys-bumpguard.svg" width="100%" alt="BumpGuard — Supply-chain DevSecOps: diff-first npm AST risk scoring on PRs" />
+  </a>
+  <a href="https://github.com/quantababy/veritaschain">
+    <img src="./assets/sys-veritaschain.svg" width="100%" alt="VeritasChain — AI provenance & GNN: 451 passing unit tests and on-chain proofs" />
+  </a>
+</p>
 
 <details>
-<summary><strong>Inspect architecture highlights</strong>  <sub>(1-line technical breakdowns)</sub></summary>
+<summary><strong>Inspect architecture highlights &amp; proofs</strong>  <sub>(1-line breakdowns &amp; artifacts)</sub></summary>
 
 <br>
 
-* **Celeris:** Revision-keyed cache invalidates SQLite exception summaries deterministically on planner edits (`-99.7%` warm HTTP latency).
-* **AEGIS:** Defense Guard V2 chains Shannon entropy, Base64 decoding, cosine similarity, and DAG red-teaming with live SSE telemetry.
-* **BumpGuard:** In-memory tarball extraction diffs ASTs between npm releases to flag only newly introduced risky behaviors.
-* **VeritasChain:** Trie/heap claim deduplication + LangChain/FAISS RAG + PyTorch Geometric GNN trust scoring + IPFS/Solidity provenance.
+* **Celeris:** Revision-keyed cache invalidates SQLite exception summaries deterministically on planner edits (`-99.7%` warm HTTP latency) · [Cache Commit](https://github.com/quantababy/celeris/commit/03d14d0696a80396d1b17ac5924a98c8504bbe90).
+* **VolatilityForge:** Leak-free 5-day walk-forward evaluation across EWMA, GARCH, HAR-RV, and LightGBM (`-18.54%` OOS QLIKE) · [OOS CSV](https://github.com/quantababy/VolatilityForge/blob/3a1ce3338630b485a5e5d87cea69a48bb19cf679/reports/har_rv_five_day_oos_smearing_experiment.csv).
+* **AEGIS:** Defense Guard V2 chains Shannon entropy, Base64 decoding, cosine similarity, and DAG red-teaming with live SSE telemetry · [Source](https://github.com/quantababy/aegis).
+* **BumpGuard:** In-memory tarball extraction diffs ASTs between npm releases to flag only newly introduced risky behaviors · [ADR-001](https://github.com/quantababy/bumpguard/blob/HEAD/docs/decisions/001-diff-first-architecture.md).
+* **VeritasChain:** Trie/heap claim deduplication + LangChain/FAISS RAG + PyTorch Geometric GNN trust scoring + IPFS/Solidity provenance · [Source](https://github.com/quantababy/veritaschain).
 
 </details>
 
