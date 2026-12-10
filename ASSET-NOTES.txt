@@ -1,5 +1,0 @@
-Upload README.md and the entire assets directory together to the root of quantababy/quantababy (main).
-The original visual files were not available. These reconstructed assets preserve the intended layout and color language, not the exact original artwork.
-The dial uses 1,196 valid chronological dates from the pinned VolatilityForge CSV (496 lower corrected QLIKE losses); the surface uses the mean realized variance of every four consecutive valid observations, with log-scaled height. Both GIFs are pre-rendered and loop without JavaScript.
-Source: https://github.com/quantababy/VolatilityForge/blob/3a1ce3338630b485a5e5d87cea69a48bb19cf679/reports/har_rv_five_day_oos_smearing_experiment.csv
-External telemetry cards are still third-party services.
