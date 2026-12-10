@@ -99,44 +99,11 @@
   </a>
 </p>
 
-<details>
-<summary><img src="./assets/arch-summary.svg" width="460" alt="Inspect architecture highlights &amp; proofs" /></summary>
-
-<br>
-
-<p align="center">
-  <a href="https://github.com/quantababy/celeris/commit/03d14d0696a80396d1b17ac5924a98c8504bbe90">
-    <img src="./assets/arch-celeris.svg" width="100%" alt="Celeris architecture highlight and cache commit proof" />
-  </a>
-  <a href="https://github.com/quantababy/VolatilityForge/blob/3a1ce3338630b485a5e5d87cea69a48bb19cf679/reports/har_rv_five_day_oos_smearing_experiment.csv">
-    <img src="./assets/arch-volatilityforge.svg" width="100%" alt="VolatilityForge architecture highlight and OOS CSV proof" />
-  </a>
-  <a href="https://github.com/quantababy/aegis">
-    <img src="./assets/arch-aegis.svg" width="100%" alt="AEGIS architecture highlight and source proof" />
-  </a>
-  <a href="https://github.com/quantababy/bumpguard/blob/HEAD/docs/decisions/001-diff-first-architecture.md">
-    <img src="./assets/arch-bumpguard.svg" width="100%" alt="BumpGuard architecture highlight and ADR-001 proof" />
-  </a>
-  <a href="https://github.com/quantababy/veritaschain">
-    <img src="./assets/arch-veritaschain.svg" width="100%" alt="VeritasChain architecture highlight and source proof" />
-  </a>
-</p>
-
-</details>
-
 ---
 
 <a id="stack"></a>
 
-<!-- 8. VISUAL STACK GRID + ANIMATED FOOTER -->
+<!-- 8. VISUAL STACK GRID -->
 <p align="center">
   <img src="./assets/stack-floating.svg" width="840" alt="Engineering Stack" />
-</p>
-
-<p align="center">
-  <a href="#top"><kbd> ↑ Back to Top </kbd></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e1b4b,100:090d16&height=90&section=footer&animation=twinkling" width="100%" alt="Animated Footer Wave" />
 </p>
