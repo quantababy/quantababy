@@ -10,22 +10,22 @@
 <!-- 2. CUSTOM ACTION BUTTONS -->
 <p align="center">
   <a href="https://www.linkedin.com/in/quantababy/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect_%E2%86%97-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=090D16" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect_%E2%86%97-27272A?style=for-the-badge&logo=linkedin&logoColor=E4E4E7&labelColor=09090B" alt="LinkedIn" />
   </a>
   <a href="https://leetcode.com/u/prabhat_4884/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-1612_Rating_%E2%86%97-E08E6D?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=090D16" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-1612_Rating_%E2%86%97-27272A?style=for-the-badge&logo=leetcode&logoColor=E4E4E7&labelColor=09090B" alt="LeetCode" />
   </a>
   <a href="https://www.geeksforgeeks.org/profile/quantababy?tab=activity" target="_blank">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-Live_Stats_%E2%86%97-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46&labelColor=090D16" alt="GeeksforGeeks" />
+    <img src="https://img.shields.io/badge/GeeksforGeeks-Live_Stats_%E2%86%97-27272A?style=for-the-badge&logo=geeksforgeeks&logoColor=E4E4E7&labelColor=09090B" alt="GeeksforGeeks" />
   </a>
   <a href="https://quantababy.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/3D_Portfolio-Live_%E2%86%97-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=090D16" alt="3D Portfolio" />
+    <img src="https://img.shields.io/badge/3D_Portfolio-Live_%E2%86%97-27272A?style=for-the-badge&logo=vercel&logoColor=E4E4E7&labelColor=09090B" alt="3D Portfolio" />
   </a>
   <a href="https://quantababy.vercel.app/resume.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/Resume-PDF_%E2%86%93-4C1D95?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=090D16" alt="Resume PDF" />
+    <img src="https://img.shields.io/badge/Resume-PDF_%E2%86%93-27272A?style=for-the-badge&logo=adobeacrobatreader&logoColor=E4E4E7&labelColor=09090B" alt="Resume PDF" />
   </a>
   <a href="mailto:rajkantiwari1412@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-1E293B?style=for-the-badge&logo=gmail&logoColor=E08E6D&labelColor=090D16" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact-27272A?style=for-the-badge&logo=gmail&logoColor=E4E4E7&labelColor=09090B" alt="Email" />
   </a>
 </p>
 
@@ -46,7 +46,7 @@
 
 <!-- 4. REAL-TIME MONITORING WALL (LEETCODE + GFG + GITHUB) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=14&duration=2600&pause=1400&color=E08E6D&center=true&vCenter=true&repeat=true&width=720&height=30&lines=%E2%9A%A1+REAL-TIME+TELEMETRY+%C2%B7+LEETCODE+%C2%B7+GEEKSFORGEEKS+%C2%B7+GITHUB;LIVE+SIGNAL+%C2%B7+AUTO-SYNCED+PROBLEM+SOLVING+%26+COMMIT+PULSE" alt="Real-time telemetry header" />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=14&duration=2600&pause=1400&color=E4E4E7&center=true&vCenter=true&repeat=true&width=720&height=30&lines=%E2%9A%A1+REAL-TIME+TELEMETRY+%C2%B7+LEETCODE+%C2%B7+GEEKSFORGEEKS+%C2%B7+GITHUB;LIVE+SIGNAL+%C2%B7+AUTO-SYNCED+PROBLEM+SOLVING+%26+COMMIT+PULSE" alt="Real-time telemetry header" />
 </p>
 
 <p align="center">
