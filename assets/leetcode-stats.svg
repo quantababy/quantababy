@@ -40,7 +40,7 @@
       <text x="452" y="16" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#94a3b8">#99555</text>
     </g>
 
-    <!-- Animated Circular Progress Ring (710 Solved) -->
+    <!-- Animated Circular Progress Ring (711 Solved) -->
     <g transform="translate(88, 108)">
       <circle cx="0" cy="0" r="36" fill="none" stroke="#1e293b" stroke-width="6" />
       <circle cx="0" cy="0" r="36" fill="none" stroke="url(#lcArc)" stroke-width="6" stroke-linecap="round"
@@ -50,7 +50,7 @@
       <circle r="3.2" fill="#f59e0b" filter="url(#lcGlow)">
         <animateMotion dur="6s" repeatCount="indefinite" path="M 0 -43 A 43 43 0 1 1 -0.1 -43 Z" />
       </circle>
-      <text x="0" y="6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="800" fill="#f8fafc">710</text>
+      <text x="0" y="6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="800" fill="#f8fafc">711</text>
     </g>
 
     <!-- Difficulty Progress Bars -->
@@ -75,10 +75,10 @@
 
       <!-- Hard -->
       <text x="0" y="74" fill="#cbd5e1" font-weight="600">Hard</text>
-      <text x="316" y="74" text-anchor="end" fill="#94a3b8"><tspan fill="#f8fafc" font-weight="700">136</tspan> / 1001</text>
+      <text x="316" y="74" text-anchor="end" fill="#94a3b8"><tspan fill="#f8fafc" font-weight="700">137</tspan> / 1001</text>
       <rect x="0" y="81" width="316" height="5" rx="2.5" fill="#1e293b" />
-      <rect x="0" y="81" width="42.9" height="5" rx="2.5" fill="#ef4444">
-        <animate attributeName="width" values="10;42.9;42.9" dur="2.6s" repeatCount="1" fill="freeze" />
+      <rect x="0" y="81" width="43.2" height="5" rx="2.5" fill="#ef4444">
+        <animate attributeName="width" values="10;43.2;43.2" dur="2.6s" repeatCount="1" fill="freeze" />
         <animate attributeName="opacity" values="0.85;1;0.85" dur="3.2s" begin="1.2s" repeatCount="indefinite" />
       </rect>
     </g>
