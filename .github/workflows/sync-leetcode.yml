@@ -1,0 +1,36 @@
+name: Sync LeetCode Telemetry
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch live LeetCode stats and update SVG
+        run: python scripts/sync_leetcode.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet assets/leetcode-stats.svg README.md; then
+            git add assets/leetcode-stats.svg README.md
+            git commit -m "chore: sync live LeetCode stats"
+            git push
+          else
+            echo "No LeetCode stat changes."
+          fi
