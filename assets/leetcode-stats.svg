@@ -40,24 +40,24 @@
       <text x="452" y="16" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#94a3b8">#97095</text>
     </g>
 
-    <!-- Animated Circular Progress Ring (717 Solved) -->
+    <!-- Animated Circular Progress Ring (720 Solved) -->
     <g transform="translate(88, 108)">
       <circle cx="0" cy="0" r="36" fill="none" stroke="#1e293b" stroke-width="6" />
       <circle cx="0" cy="0" r="36" fill="none" stroke="url(#lcArc)" stroke-width="6" stroke-linecap="round"
-        stroke-dasharray="39.1 187.0" transform="rotate(-90)" filter="url(#lcGlow)">
-        <animate attributeName="stroke-dasharray" values="34.1 192.0;47.1 179.0;34.1 192.0" dur="4s" repeatCount="indefinite" />
+        stroke-dasharray="39.3 186.9" transform="rotate(-90)" filter="url(#lcGlow)">
+        <animate attributeName="stroke-dasharray" values="34.3 191.9;47.3 178.9;34.3 191.9" dur="4s" repeatCount="indefinite" />
       </circle>
       <circle r="3.2" fill="#f59e0b" filter="url(#lcGlow)">
         <animateMotion dur="6s" repeatCount="indefinite" path="M 0 -43 A 43 43 0 1 1 -0.1 -43 Z" />
       </circle>
-      <text x="0" y="6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="800" fill="#f8fafc">717</text>
+      <text x="0" y="6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="800" fill="#f8fafc">720</text>
     </g>
 
     <!-- Difficulty Progress Bars -->
     <g transform="translate(158, 72)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
       <!-- Easy -->
       <text x="0" y="10" fill="#cbd5e1" font-weight="600">Easy</text>
-      <text x="316" y="10" text-anchor="end" fill="#94a3b8"><tspan fill="#f8fafc" font-weight="700">102</tspan> / 980</text>
+      <text x="316" y="10" text-anchor="end" fill="#94a3b8"><tspan fill="#f8fafc" font-weight="700">102</tspan> / 981</text>
       <rect x="0" y="17" width="316" height="5" rx="2.5" fill="#1e293b" />
       <rect x="0" y="17" width="32.9" height="5" rx="2.5" fill="#22c55e">
         <animate attributeName="width" values="10;32.9;32.9" dur="2.2s" repeatCount="1" fill="freeze" />
@@ -66,7 +66,7 @@
 
       <!-- Medium -->
       <text x="0" y="42" fill="#cbd5e1" font-weight="600">Medium</text>
-      <text x="316" y="42" text-anchor="end" fill="#94a3b8"><tspan fill="#f8fafc" font-weight="700">475</tspan> / 2162</text>
+      <text x="316" y="42" text-anchor="end" fill="#94a3b8"><tspan fill="#f8fafc" font-weight="700">475</tspan> / 2164</text>
       <rect x="0" y="49" width="316" height="5" rx="2.5" fill="#1e293b" />
       <rect x="0" y="49" width="69.4" height="5" rx="2.5" fill="#f59e0b">
         <animate attributeName="width" values="16;69.4;69.4" dur="2.4s" repeatCount="1" fill="freeze" />
@@ -75,10 +75,10 @@
 
       <!-- Hard -->
       <text x="0" y="74" fill="#cbd5e1" font-weight="600">Hard</text>
-      <text x="316" y="74" text-anchor="end" fill="#94a3b8"><tspan fill="#f8fafc" font-weight="700">140</tspan> / 1001</text>
+      <text x="316" y="74" text-anchor="end" fill="#94a3b8"><tspan fill="#f8fafc" font-weight="700">143</tspan> / 1002</text>
       <rect x="0" y="81" width="316" height="5" rx="2.5" fill="#1e293b" />
-      <rect x="0" y="81" width="44.2" height="5" rx="2.5" fill="#ef4444">
-        <animate attributeName="width" values="10;44.2;44.2" dur="2.6s" repeatCount="1" fill="freeze" />
+      <rect x="0" y="81" width="45.1" height="5" rx="2.5" fill="#ef4444">
+        <animate attributeName="width" values="10;45.1;45.1" dur="2.6s" repeatCount="1" fill="freeze" />
         <animate attributeName="opacity" values="0.85;1;0.85" dur="3.2s" begin="1.2s" repeatCount="indefinite" />
       </rect>
     </g>
