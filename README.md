@@ -51,7 +51,7 @@
 
 <p align="center">
   <a href="https://leetcode.com/u/prabhat_4884/">
-    <img width="48%" src="./assets/leetcode-stats.svg?v=a64367a7" alt="LeetCode Real-Time Stats" />
+    <img width="48%" src="./assets/leetcode-stats.svg?v=9c4d385b" alt="LeetCode Real-Time Stats" />
   </a>
   <a href="https://www.geeksforgeeks.org/profile/quantababy?tab=activity">
     <img width="48%" src="./assets/gfg-stats.svg?v=color2" alt="GeeksforGeeks Real-Time Stats" />
