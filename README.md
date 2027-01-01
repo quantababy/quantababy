@@ -5,7 +5,26 @@
 **B.Tech CSE (AI) '27 @ GCET** · Greater Noida, IN  
 *Open to SWE & Applied ML Internships / 2027 New-Grad Roles*
 
-[Portfolio](https://quantababy.vercel.app/) · [Resume](https://quantababy.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/quantababy/) · [LeetCode](https://leetcode.com/u/prabhat_4884/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/quantababy?tab=activity) · [Email](mailto:rajkantiwari1412@gmail.com)
+<p align="center">
+  <a href="https://quantababy.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Portfolio" />
+  </a>
+  <a href="https://quantababy.vercel.app/resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-0D1117?style=flat-square&logo=readthedocs&logoColor=FFFFFF" alt="Resume" />
+  </a>
+  <a href="https://www.linkedin.com/in/quantababy/">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/prabhat_4884/">
+    <img src="https://img.shields.io/badge/LeetCode-0D1117?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+  </a>
+  <a href="https://www.geeksforgeeks.org/profile/quantababy?tab=activity">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-0D1117?style=flat-square&logo=geeksforgeeks&logoColor=2F8D46" alt="GeeksforGeeks" />
+  </a>
+  <a href="mailto:rajkantiwari1412@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+</p>
 
 </div>
 
@@ -35,4 +54,19 @@
   <a href="https://www.geeksforgeeks.org/profile/quantababy?tab=activity">
     <img src="https://img.shields.io/badge/GeeksforGeeks-164%2B%20Solved-0D1117?style=flat-square&logo=geeksforgeeks&logoColor=2F8D46&labelColor=161B22" alt="GeeksforGeeks" />
   </a>
-  <a href="
+  <a href="https://github.com/quantababy?tab=repositories">
+    <img src="https://img.shields.io/github/stars/quantababy?label=GitHub%20Stars&style=flat-square&logo=github&logoColor=FFFFFF&color=0D1117&labelColor=161B22" alt="GitHub Stars" />
+  </a>
+  <a href="https://github.com/quantababy">
+    <img src="https://img.shields.io/github/followers/quantababy?label=Followers&style=flat-square&logo=github&logoColor=FFFFFF&color=0D1117&labelColor=161B22" alt="GitHub Followers" />
+  </a>
+</p>
+
+---
+
+### ◈ Engineering Stack
+
+* **Languages:** Python, TypeScript / JavaScript, C++, SQL, Solidity
+* **ML & Data:** PyTorch, PyTorch Geometric, Scikit-learn, FAISS, Pandas, NumPy
+* **Backend & Systems:** FastAPI, Node.js, Nginx, Docker, Redis, SSE Telemetry
+* **Frontend:** React, Next.js, Tailwind CSS, Three.js
