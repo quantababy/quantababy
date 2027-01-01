@@ -23,23 +23,20 @@
 
 ---
 
-### ⚡ Live Telemetry
+### ⚡ Coding & Activity Signals
 
-<p align="center">
+<p align="left">
   <a href="https://leetcode.com/u/prabhat_4884/">
-    <img width="48%" src="./assets/leetcode-stats.svg?v=0d313204" alt="LeetCode Stats" />
+    <img src="https://img.shields.io/badge/LeetCode-1612%20Rating-0D1117?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
   </a>
   <a href="https://www.geeksforgeeks.org/profile/quantababy?tab=activity">
-    <img width="48%" src="./assets/gfg-stats.svg?v=color2" alt="GeeksforGeeks Stats" />
+    <img src="https://img.shields.io/badge/GeeksforGeeks-164%2B%20Solved-0D1117?style=flat-square&logo=geeksforgeeks&logoColor=2F8D46" alt="GeeksforGeeks" />
   </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/quantababy">
-    <img width="48%" src="./assets/github-stats.svg?v=color2" alt="GitHub Stats" />
+  <a href="https://github.com/quantababy?tab=repositories">
+    <img src="https://img.shields.io/github/stars/quantababy?label=GitHub%20Stars&style=flat-square&logo=github&logoColor=FFFFFF&color=0D1117&labelColor=161B22" alt="GitHub Stars" />
   </a>
   <a href="https://github.com/quantababy">
-    <img width="48%" src="./assets/github-streak.svg?v=color2" alt="GitHub Streak" />
+    <img src="https://img.shields.io/github/followers/quantababy?label=Followers&style=flat-square&logo=github&logoColor=FFFFFF&color=0D1117&labelColor=161B22" alt="GitHub Followers" />
   </a>
 </p>
 
