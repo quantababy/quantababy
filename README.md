@@ -27,7 +27,7 @@
 
 <p align="left">
   <a href="https://leetcode.com/u/prabhat_4884/">
-    <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&logo=leetcode&logoColor=FFA116&label=LeetCode%20Solved&labelColor=161B22&color=0D1117&query=%24.totalSolved&url=https%3A%2F%2Fleetcode-stats-api.herokuapp.com%2Fprabhat_4884" alt="LeetCode Solved" />
+    <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fleetinfo-api.vercel.app%2Fapi%2Fshields%3Fusername%3Dprabhat_4884%26stat%3Dsolved&style=flat-square&logo=leetcode&logoColor=FFA116&label=LeetCode%20Solved&labelColor=161B22&color=0D1117" alt="LeetCode Solved" />
   </a>
   <a href="https://leetcode.com/u/prabhat_4884/">
     <img src="https://img.shields.io/badge/LeetCode-1612%20Rating-0D1117?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=161B22" alt="LeetCode Rating" />
@@ -35,19 +35,4 @@
   <a href="https://www.geeksforgeeks.org/profile/quantababy?tab=activity">
     <img src="https://img.shields.io/badge/GeeksforGeeks-164%2B%20Solved-0D1117?style=flat-square&logo=geeksforgeeks&logoColor=2F8D46&labelColor=161B22" alt="GeeksforGeeks" />
   </a>
-  <a href="https://github.com/quantababy?tab=repositories">
-    <img src="https://img.shields.io/github/stars/quantababy?label=GitHub%20Stars&style=flat-square&logo=github&logoColor=FFFFFF&color=0D1117&labelColor=161B22" alt="GitHub Stars" />
-  </a>
-  <a href="https://github.com/quantababy">
-    <img src="https://img.shields.io/github/followers/quantababy?label=Followers&style=flat-square&logo=github&logoColor=FFFFFF&color=0D1117&labelColor=161B22" alt="GitHub Followers" />
-  </a>
-</p>
-
----
-
-### ◈ Engineering Stack
-
-* **Languages:** Python, TypeScript / JavaScript, C++, SQL, Solidity
-* **ML & Data:** PyTorch, PyTorch Geometric, Scikit-learn, FAISS, Pandas, NumPy
-* **Backend & Systems:** FastAPI, Node.js, Nginx, Docker, Redis, SSE Telemetry
-* **Frontend:** React, Next.js, Tailwind CSS, Three.js
+  <a href="
