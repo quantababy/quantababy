@@ -46,13 +46,10 @@
 
 <p align="left">
   <a href="https://leetcode.com/u/prabhat_4884/">
-    <img src="https://img.shields.io/badge/LeetCode-1612%20Rating%20%C2%B7%20300%2B%20Solved-0D1117?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=161B22" alt="LeetCode Rating and Solved" />
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fleetcode-api-faisalshohag.vercel.app%2Fprabhat_4884&query=%24.totalSolved&prefix=1612%20Rating%20%C2%B7%20&suffix=%20Solved&label=LeetCode&style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=161B22&color=0D1117" alt="LeetCode Real-Time Solved" />
   </a>
   <a href="https://www.geeksforgeeks.org/profile/quantababy?tab=activity">
     <img src="https://img.shields.io/badge/GeeksforGeeks-164%2B%20Solved-0D1117?style=flat-square&logo=geeksforgeeks&logoColor=2F8D46&labelColor=161B22" alt="GeeksforGeeks" />
-  </a>
-  <a href="https://github.com/quantababy?tab=repositories">
-    <img src="https://img.shields.io/github/stars/quantababy?label=GitHub%20Stars&style=flat-square&logo=github&logoColor=FFFFFF&color=0D1117&labelColor=161B22" alt="GitHub Stars" />
   </a>
 </p>
 
